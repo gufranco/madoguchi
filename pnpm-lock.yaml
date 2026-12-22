@@ -207,8 +207,8 @@ importers:
         specifier: 21.0.4
         version: 21.0.4
       html-validate:
-        specifier: 11.29.0
-        version: 11.29.0(vitest@5.1.2)
+        specifier: 11.30.0
+        version: 11.30.0(vitest@5.1.2)
       typescript:
         specifier: 7.1.2
         version: 7.1.2
@@ -764,8 +764,8 @@ packages:
     resolution: {integrity: sha512-tFm+GaLBgo6o0awHnvHaNoraVo27qJ+2tZEtZ+cIa08hXbeitrxAJajLI05hsUy/2/YTKcUjQYzHe5mCcraLBw==}
     engines: {node: '>=20.0.0'}
 
-  html-validate@11.29.0:
-    resolution: {integrity: sha512-5rSDIABzf72W8MmfMdZJy/B4PjVFJHESH7IzrWc42tHbo9P7VibNXHDH7i1cWlAXkepHG8hLIx0Qn4NPcU5eEQ==}
+  html-validate@11.30.0:
+    resolution: {integrity: sha512-tlzzEV32nrWk5r6jPgVLKi2+1U+PRzxicQi8SDf3JvIh5I5kZ7UgxlV3oCvTLhj7QcMPyp1pBfTfdOkAkbcopQ==}
     engines: {node: ^22.22.0 || >= 24.8.0}
     hasBin: true
     peerDependencies:
@@ -1395,7 +1395,7 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  html-validate@11.29.0(vitest@5.1.2):
+  html-validate@11.30.0(vitest@5.1.2):
     dependencies:
       '@html-validate/stylish': 6.2.0
       '@sidvind/better-ajv-errors': 7.0.0(ajv@8.20.0)
